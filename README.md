@@ -18,13 +18,13 @@ This repository implements a **Closed loop, cost governed architecture** that  o
 ## Key Resullts (Held on Hillstrom BenchMark)
 
 
-* **Pareto Risk–Return Frontier:** Unpenalized optimization ($\lambda = 0.00$) yields negative worst-case returns ($\text{LCB}_{95} \in [-\$0.3519, -\$0.0717]/\text{user}$ across budgets \$250–\$750). Strictly positive worst-case return emerges only at high risk aversion ($\lambda \ge 1.38$; $\lambda = 1.50$ in the benchmark grid) across high-SNR cohorts.
-* **Architectural Ablation (`DACH_Growth_500`):** `Adversarial_Debate_MAS` converges in **2 rounds** (vs. 3 for `Single_LLM_Strategist`), achieving **\$55.60** active spend, **+\$1,163.41** ex-ante net lift, and **+\$0.02851/user** $\text{LCB}_{95}$.
-* **Capital Preservation (`DACH_Strict_Margin_500`):** Under an unattainable $\tau_{\text{LCB}} = +\$0.150/\text{user}$ hurdle, the Safe Gate deterministically vetoes all candidate proposals across 6 rounds (`FAILED_TO_CONTROL_SAFE_MODE`, **\$0.00** authorized spend).
+* **Pareto Risk–Return Frontier:** Unpenalized optimization (λ= 0.00$) yields negative worst-case returns (LCB95 ∈ [-\$0.3519, -\$0.0717]/user across budgets \$250–\$750). Strictly positive worst-case return emerges only at high risk aversion (λ >= 1.38$; λ >= 1.50$ in the benchmark grid) across high-SNR cohorts.
+* **Architectural Ablation (`DACH_Growth_500`):** `Adversarial_Debate_MAS` converges in **2 rounds** (vs. 3 for `Single_LLM_Strategist`), achieving **\$55.60** active spend, **+\$1,163.41** ex-ante net lift, and **+\$0.02851/user** $LCB95$.
+* **Capital Preservation (`DACH_Strict_Margin_500`):** Under an unattainable τLCB = +\$0.150/user  hurdle, the Safe Gate deterministically vetoes all candidate proposals across 6 rounds (`FAILED_TO_CONTROL_SAFE_MODE`, **\$0.00** authorized spend).
 
 
 # Repository Sturcture
-
+´´´text
 .
 ├── conftest.py                         # Adds project root to sys.path for pytest
 ├── requirements.txt                    # Python dependencies
@@ -52,11 +52,9 @@ This repository implements a **Closed loop, cost governed architecture** that  o
 │   ├── test_math_proofs.py             # Proofs 1–2: planted uplift recovery & EconML equivalence
 │   └── test_solver_and_placebo.py      # Proofs 3–4: MILP invariants & 100x placebo permutation test
 └── results/                            # Saved CSVs, executive memos, transcripts, Pareto plot
+´´´
 
-
-## Steup & Installation 
-
----
+---------------------------------------
 
 ## Setup & Installation
 
