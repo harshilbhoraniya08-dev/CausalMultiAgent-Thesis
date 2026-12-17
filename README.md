@@ -24,7 +24,7 @@ This repository implements a **Closed loop, cost governed architecture** that  o
 
 
 # Repository Sturcture
-´´´text
+```text
 .
 ├── conftest.py                         # Adds project root to sys.path for pytest
 ├── requirements.txt                    # Python dependencies
@@ -52,7 +52,7 @@ This repository implements a **Closed loop, cost governed architecture** that  o
 │   ├── test_math_proofs.py             # Proofs 1–2: planted uplift recovery & EconML equivalence
 │   └── test_solver_and_placebo.py      # Proofs 3–4: MILP invariants & 100x placebo permutation test
 └── results/                            # Saved CSVs, executive memos, transcripts, Pareto plot
-´´´
+```
 
 ---------------------------------------
 
