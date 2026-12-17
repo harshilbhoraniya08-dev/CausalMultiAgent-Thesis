@@ -1,0 +1,13 @@
+Scenario,Agent_Type,Deployed,Status,Rounds,Authorized_Spend ($),ExAnte_Net_Lift ($),Verified_LCB_95 ($/user)
+DACH_Growth_500,1. Rule_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,6,0.0,0.0,0.0
+DACH_Growth_500,2. Single_LLM_Strategist,True,APPROVED_AND_DEPLOYED,3,6.95,116.18,0.00068
+DACH_Growth_500,3. ADversial_Debate_MAS,True,APPROVED_AND_DEPLOYED,2,55.6,1163.41,0.02851
+DACH_Balanced_500,1. Rule_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,6,0.0,0.0,0.0
+DACH_Balanced_500,2. Single_LLM_Strategist,True,APPROVED_AND_DEPLOYED,4,6.95,116.18,0.00118
+DACH_Balanced_500,3. ADversial_Debate_MAS,True,APPROVED_AND_DEPLOYED,2,15.55,306.57,0.00271
+DACH_Strict_Margin_500,1. Rule_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,6,0.0,0.0,0.0
+DACH_Strict_Margin_500,2. Single_LLM_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,6,0.0,0.0,0.0
+DACH_Strict_Margin_500,3. ADversial_Debate_MAS,False,FAILED_TO_CONTROL_SAFE_MODE,6,0.0,0.0,0.0
+DACH_Highspend_Scale_500,1. Rule_Strategist,True,APPROVED_AND_DEPLOYED,4,0.0,0.0,0.0
+DACH_Highspend_Scale_500,2. Single_LLM_Strategist,True,APPROVED_AND_DEPLOYED,3,6.95,116.18,0.00068
+DACH_Highspend_Scale_500,3. ADversial_Debate_MAS,True,APPROVED_AND_DEPLOYED,2,14.7,290.39,0.00523

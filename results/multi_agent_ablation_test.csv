@@ -1,0 +1,7 @@
+Scenario,Agent_Type,Deployed,status,Rounds,Authorized_Spend ($),ExAnte_Net_Lift ($),Verified_LCB_95 ($/user)
+DACH_Growth_500,Rule_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,8,0.0,0.0,0.0
+DACH_Growth_500,LLM_Telemetry_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,8,0.0,0.0,0.0
+DACH_Balanced_500,Rule_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,5,0.0,0.0,0.0
+DACH_Balanced_500,LLM_Telemetry_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,5,0.0,0.0,0.0
+DACH_Strict_Margin_500,Rule_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,8,0.0,0.0,0.0
+DACH_Strict_Margin_500,LLM_Telemetry_Strategist,False,FAILED_TO_CONTROL_SAFE_MODE,8,0.0,0.0,0.0

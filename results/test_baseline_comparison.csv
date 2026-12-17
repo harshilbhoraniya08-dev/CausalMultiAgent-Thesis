@@ -1,0 +1,6 @@
+Policy,Treadted_Users,Total_Spend ($),DR_net_Lift ($),Lift_Per_User ($),LCB_95 ($/user),UCB_95 ($/user),SafeGate_Approved
+0. Zero-Spend COntrol,0,0.0,0.0,0.0,0.0,0.0,False
+1. Blanket Mens E-mail (Capped),9999,499.95,4780.59,0.3735,-0.0678,0.8298,False
+2. Blanket Womens E-Mail (Capped),9999,499.95,4738.85,0.3702,-0.1178,0.86,False
+3. Greedy MILP (lambda=0.0),9998,499.9,4324.83,0.3379,-0.0883,0.7801,False
+4. Proposed Risk-Aware MILP + SafeGate,0,0.0,0.0,0.0,0.0,0.0,False
